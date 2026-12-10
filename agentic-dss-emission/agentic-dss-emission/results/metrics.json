@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "imputation_rmse": 3.171393881294504,
+  "iqr_outlier_rate": 0.005,
+  "pca_components": 3,
+  "pca_explained_variance": [
+    0.8679645638010405,
+    0.05114102144303917,
+    0.04300256803980839
+  ],
+  "pca_cumulative_variance": 0.9621081532838881,
+  "forecast_rmse_ppm": 5.379106884534824,
+  "forecast_mape_pct": 0.9791448801970861,
+  "ewma_episodes_crossing_ucl": "3/3",
+  "violation_rate": 0.03,
+  "detector_auroc": 0.8008125715922106,
+  "shapley_event_t": 775,
+  "shapley_values": {
+    "PC1": 0.6930570733029284,
+    "PC2": 0.04934186980293592,
+    "PC3": 0.016636932738672006,
+    "lag1": -0.0943193190012125,
+    "lag2": 0.15392218045437434
+  },
+  "shapley_efficiency_gap": 1.1102230246251565e-16,
+  "decision_counts": {
+    "ALERT": 157,
+    "MITIGATE": 312,
+    "MONITOR": 1931
+  },
+  "cusum_alarm_t": 1627,
+  "cusum_delay_after_drift_h": 127,
+  "post_drift_rmse_stale": 6.925497584545277,
+  "post_drift_rmse_recalibrated": 5.290212698527514,
+  "recalibration_error_reduction_pct": 23.612525541370676
+}
